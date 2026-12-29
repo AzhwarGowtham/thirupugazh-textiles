@@ -21,8 +21,10 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-30 bg-maroon text-white shadow">
       <div className="container-x flex h-16 items-center justify-between">
-        <Link href="/" className="font-serif text-xl tracking-wide !text-white">
-          Thiruppugazh <span className="text-gold">Textiles</span>
+        <Link href="/" className="flex items-center gap-2 font-serif text-xl tracking-wide !text-white">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.svg" alt="" width={40} height={40} className="h-10 w-10" />
+          <span>Thiruppugazh <span className="text-gold">Textiles</span></span>
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
           {links.map(([h, t]) => (
