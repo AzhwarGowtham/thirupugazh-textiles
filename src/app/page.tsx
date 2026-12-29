@@ -10,16 +10,16 @@ export default function Home() {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-maroon to-maroon-dark px-4 py-20 text-center text-white md:py-28">
+      <section className="bg-gradient-to-br from-sandal to-sandal-dark px-4 py-20 text-center md:py-28">
         <div className="fade-up mx-auto max-w-2xl">
-          <p className="mb-3 text-sm uppercase tracking-[.3em] text-gold">Vembadithalam, Salem</p>
-          <h1 className="!text-white text-4xl md:text-6xl">{SITE.name}</h1>
-          <p className="mx-auto mt-4 max-w-lg text-[#f0dfc0]">
+          <p className="mb-3 text-sm uppercase           tracking-[.3em] text-gold-dark">Vembadithalam, Salem</p>
+                    <h1 className="text-4xl md:text-6xl">{SITE.name}</h1>
+                    <p className="mx-auto mt-4 max-w-lg text-maroon-dark/80">
             Authentic cotton, silk and wedding dhotis, woven with tradition. Order online or directly on WhatsApp.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href="/shop" className="btn">Shop Dhotis</Link>
-            <Link href="/track" className="btn btn-outline !border-gold !text-gold">Track Order</Link>
+            <Link href="/track" className="btn btn-outline">Track Order</Link>
           </div>
         </div>
       </section>
